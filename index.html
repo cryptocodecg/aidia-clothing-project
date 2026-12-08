@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A retro-inspired digital wardrobe and outfit builder.">
+  <title>Cher's Closet — Digital Wardrobe</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-star">✦</span>
+        <div><h1>CHER'S CLOSET</h1><p>YOUR VERY OWN DIGITAL WARDROBE</p></div>
+      </div>
+      <div class="header-actions">
+        <button class="small-button" id="uploadBackgroundBtn" type="button">Change background</button>
+        <input id="backgroundUpload" type="file" accept="image/*" hidden>
+        <button class="small-button" id="resetBtn" type="button">Reset outfit</button>
+      </div>
+    </header>
+
+    <section class="closet-layout">
+      <aside class="side-panel intro-panel">
+        <div class="sticker">TOTALLY<br>FABULOUS!</div>
+        <h2>Style<br>yourself.</h2>
+        <p>Mix, match, and save outfits. Pick an upper and a lower piece, then add the finishing touches.</p>
+        <div class="mini-note">FASHION RULE #1<br><strong>Have fun with it.</strong></div>
+      </aside>
+
+      <section class="wardrobe-panel" aria-label="Wardrobe and outfit builder">
+        <div class="panel-heading">
+          <div><span class="eyebrow">THE STYLE STUDIO</span><h2>Build your look</h2></div>
+          <span class="season-tag">NEW SEASON · NEW YOU</span>
+        </div>
+
+        <div class="builder-grid">
+          <section class="selection-column">
+            <div class="selection-card slider-card">
+              <div class="slot-heading"><div><span class="slot-number">01</span><h3>UPPER / TOPS</h3></div><span id="upperName" class="selected-name">Choose a top</span></div>
+              <div class="clothing-slider" aria-label="Choose an upper clothing item">
+                <button class="slider-arrow" id="upperPrev" type="button" aria-label="Previous tops">‹</button>
+                <div class="slider-window"><div id="upperTrack" class="slider-track"></div></div>
+                <button class="slider-arrow" id="upperNext" type="button" aria-label="Next tops">›</button>
+              </div>
+              <div class="slider-footer"><span id="upperPosition">0 / 0</span><span>SLIDE TO EXPLORE</span></div>
+            </div>
+
+            <div class="selection-card slider-card">
+              <div class="slot-heading"><div><span class="slot-number">02</span><h3>LOWER / BOTTOMS</h3></div><span id="lowerName" class="selected-name">Choose a bottom</span></div>
+              <div class="clothing-slider" aria-label="Choose a lower clothing item">
+                <button class="slider-arrow" id="lowerPrev" type="button" aria-label="Previous bottoms">‹</button>
+                <div class="slider-window"><div id="lowerTrack" class="slider-track"></div></div>
+                <button class="slider-arrow" id="lowerNext" type="button" aria-label="Next bottoms">›</button>
+              </div>
+              <div class="slider-footer"><span id="lowerPosition">0 / 0</span><span>SLIDE TO EXPLORE</span></div>
+            </div>
+
+            <div class="selection-card extras-card">
+              <div class="slot-heading"><div><span class="slot-number">03</span><h3>EXTRAS</h3></div><span class="selected-name">Finishing touches</span></div>
+              <div class="extras-row">
+                <button class="extra-chip" data-category="shoes" type="button">👠 Shoes</button>
+                <button class="extra-chip" data-category="accessories" type="button">👜 Accessories</button>
+              </div>
+              <div id="extrasSummary" class="extras-summary">No extras selected</div>
+            </div>
+          </section>
+
+          <section class="outfit-column">
+            <div class="outfit-title"><div><span class="eyebrow">THE FULL LOOK</span><h3>Your outfit</h3></div><span class="heart">♡</span></div>
+            <div class="outfit-stage" id="outfitStage">
+              <div class="stage-glow"></div>
+              <div class="mannequin-placeholder" id="mannequinPlaceholder">
+                <div class="mannequin-head"></div><div class="mannequin-neck"></div>
+                <div class="mannequin-body"></div><div class="mannequin-arm left"></div><div class="mannequin-arm right"></div>
+                <div class="mannequin-leg left"></div><div class="mannequin-leg right"></div>
+              </div>
+              <img id="mannequinImage" class="mannequin-image" alt="Mannequin base" hidden>
+              <div id="placeholderOutfit" class="placeholder-outfit" aria-live="polite"></div>
+              <div id="outfitLayers" class="outfit-layers"></div>
+              <div class="stage-caption">YOUR LOOK, YOUR RULES</div>
+            </div>
+            <div class="match-status" id="matchStatus" aria-live="polite">✨ Choose an upper and lower piece to build a pair.</div>
+            <div class="main-actions">
+              <button id="dressMeBtn" class="dress-button" type="button">✦ DRESS ME ✦</button>
+              <button id="saveBtn" class="save-button" type="button">♡ Save look</button>
+            </div>
+          </section>
+        </div>
+
+        <section class="catalog-section">
+          <div class="catalog-heading"><div><span class="eyebrow">PICK YOUR PIECES</span><h3 id="catalogTitle">Browse tops</h3></div><span id="itemCount" class="item-count"></span></div>
+          <nav class="category-tabs" aria-label="Clothing categories">
+            <button class="category-tab active" data-category="tops" type="button">UPPER / TOPS</button>
+            <button class="category-tab" data-category="bottoms" type="button">LOWER / BOTTOMS</button>
+            <button class="category-tab" data-category="dresses" type="button">DRESSES</button>
+            <button class="category-tab" data-category="shoes" type="button">SHOES</button>
+            <button class="category-tab" data-category="accessories" type="button">ACCESSORIES</button>
+          </nav>
+          <div id="catalogGrid" class="catalog-grid"></div>
+        </section>
+      </section>
+
+      <aside class="side-panel right-panel">
+        <div class="closet-label">THE<br>EDIT</div>
+        <h2>Save your<br>signature looks.</h2>
+        <p>Your saved outfits stay in this browser, ready whenever inspiration strikes.</p>
+        <section class="saved-section">
+          <h3>MY LOOKBOOK</h3>
+          <div id="savedLooks" class="saved-looks"><p class="empty-saved">No saved looks yet.</p></div>
+        </section>
+        <div class="asset-tools">
+          <label for="mannequinUpload" class="upload-label">＋ Add mannequin image</label>
+          <input id="mannequinUpload" type="file" accept="image/*" hidden>
+          <p>For permanent assets, add image paths to <code>assets.json</code>. Use transparent PNG layers with matching canvas dimensions.</p>
+        </div>
+      </aside>
+    </section>
+    <footer>CHER'S CLOSET <span>•</span> MIX IT. MATCH IT. MAKE IT YOURS.</footer>
+  </main>
+
+  <dialog id="itemDialog" class="item-dialog">
+    <form method="dialog"><button class="dialog-close" aria-label="Close">×</button></form>
+    <span class="eyebrow">WARDROBE ITEM</span><h2 id="dialogTitle">Choose an item</h2>
+    <p id="dialogDescription">Select an item to add it to your outfit.</p>
+    <div id="dialogGrid" class="dialog-grid"></div>
+  </dialog>
+</body>
+</html>

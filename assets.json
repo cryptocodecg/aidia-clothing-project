@@ -1,0 +1,158 @@
+{
+  "mannequin": "",
+  "background": "",
+  "items": [
+    {
+      "id": "top-01",
+      "name": "Pink T-shirt",
+      "category": "tops",
+      "slot": "upper",
+      "image": "",
+      "emoji": "👚"
+    },
+    {
+      "id": "top-02",
+      "name": "White Tee",
+      "category": "tops",
+      "slot": "upper",
+      "image": "",
+      "emoji": "👕"
+    },
+    {
+      "id": "top-03",
+      "name": "Plaid Jacket",
+      "category": "tops",
+      "slot": "upper",
+      "image": "",
+      "emoji": "🧥"
+    },
+    {
+      "id": "top-04",
+      "name": "Purple Sweater",
+      "category": "tops",
+      "slot": "upper",
+      "image": "",
+      "emoji": "🧶"
+    },
+    {
+      "id": "top-05",
+      "name": "Blue Blouse",
+      "category": "tops",
+      "slot": "upper",
+      "image": "",
+      "emoji": "👚"
+    },
+    {
+      "id": "bottom-01",
+      "name": "Blue Jeans",
+      "category": "bottoms",
+      "slot": "lower",
+      "image": "",
+      "emoji": "👖"
+    },
+    {
+      "id": "bottom-02",
+      "name": "Black Skirt",
+      "category": "bottoms",
+      "slot": "lower",
+      "image": "",
+      "emoji": "👗"
+    },
+    {
+      "id": "bottom-03",
+      "name": "Plaid Skirt",
+      "category": "bottoms",
+      "slot": "lower",
+      "image": "",
+      "emoji": "🩳"
+    },
+    {
+      "id": "bottom-04",
+      "name": "Wide-leg Pants",
+      "category": "bottoms",
+      "slot": "lower",
+      "image": "",
+      "emoji": "👖"
+    },
+    {
+      "id": "bottom-05",
+      "name": "White Trousers",
+      "category": "bottoms",
+      "slot": "lower",
+      "image": "",
+      "emoji": "👖"
+    },
+    {
+      "id": "dress-01",
+      "name": "Pink Party Dress",
+      "category": "dresses",
+      "slot": "dress",
+      "image": "",
+      "emoji": "👗"
+    },
+    {
+      "id": "dress-02",
+      "name": "Floral Dress",
+      "category": "dresses",
+      "slot": "dress",
+      "image": "",
+      "emoji": "👗"
+    },
+    {
+      "id": "shoe-01",
+      "name": "Pink Heels",
+      "category": "shoes",
+      "slot": "shoes",
+      "image": "",
+      "emoji": "👠"
+    },
+    {
+      "id": "shoe-02",
+      "name": "White Sneakers",
+      "category": "shoes",
+      "slot": "shoes",
+      "image": "",
+      "emoji": "👟"
+    },
+    {
+      "id": "shoe-03",
+      "name": "Black Boots",
+      "category": "shoes",
+      "slot": "shoes",
+      "image": "",
+      "emoji": "🥾"
+    },
+    {
+      "id": "acc-01",
+      "name": "Pink Handbag",
+      "category": "accessories",
+      "slot": "accessory",
+      "image": "",
+      "emoji": "👜"
+    },
+    {
+      "id": "acc-02",
+      "name": "Sunglasses",
+      "category": "accessories",
+      "slot": "accessory",
+      "image": "",
+      "emoji": "🕶️"
+    },
+    {
+      "id": "acc-03",
+      "name": "Pearl Necklace",
+      "category": "accessories",
+      "slot": "accessory",
+      "image": "",
+      "emoji": "📿"
+    },
+    {
+      "id": "acc-04",
+      "name": "Hair Bow",
+      "category": "accessories",
+      "slot": "accessory",
+      "image": "",
+      "emoji": "🎀"
+    }
+  ]
+}
